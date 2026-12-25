@@ -1,8 +1,9 @@
 // Service Worker: macht das Spiel offline spielbar.
 // Der Cache-Name wird von build.js automatisch aus dem Inhalt erzeugt,
 // damit installierte Geräte jede neue Fassung bekommen.
-const CACHE = 'petri-heil-11b099fd';
-const ASSETS = ['./', './index.html', './datenschutz.html', './manifest.webmanifest', './icon-192.png', './icon-512.png'];
+const CACHE = 'petri-heil-1d11f246';
+const ASSETS = ['./', './index.html', './datenschutz.html', './manifest.webmanifest', './icon-192.png', './icon-512.png',
+  './fonts/silkscreen-400-latin.woff2', './fonts/silkscreen-700-latin.woff2', './fonts/vt323-400-latin.woff2'];
 
 self.addEventListener('install', e => {
   e.waitUntil(caches.open(CACHE).then(c => c.addAll(ASSETS)).then(() => self.skipWaiting()));

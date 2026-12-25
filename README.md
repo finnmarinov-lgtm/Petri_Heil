@@ -16,6 +16,7 @@ Testschnittstelle `window.__ph` (Spielzustand, `update`/`draw` für Bild-für-Bi
 | `game.html` | **Die Quelldatei.** Hier wird das Spiel bearbeitet. |
 | `index.html` | Erzeugt aus `game.html`. Die Version fürs Web, installierbar als App. Nicht von Hand bearbeiten. |
 | `datenschutz.html` | Datenschutzerklärung (Deutsch und Englisch), im Titelmenü verlinkt. Bei neuen Datenflüssen mitpflegen. |
+| `fonts/` | Die Pixel-Schriften Silkscreen und VT323 mit ihren Lizenzen (SIL OFL). Werden selbst ausgeliefert, nicht von Google geladen. |
 | `build.js` | Macht aus `game.html` die Datei `index.html`. |
 | `manifest.webmanifest` | Name, Icon und Farben der App. |
 | `sw.js` | Service Worker, macht das Spiel offline spielbar. |

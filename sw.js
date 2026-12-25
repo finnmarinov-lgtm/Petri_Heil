@@ -1,8 +1,8 @@
 // Service Worker: macht das Spiel offline spielbar.
 // Der Cache-Name wird von build.js automatisch aus dem Inhalt erzeugt,
 // damit installierte Geräte jede neue Fassung bekommen.
-const CACHE = 'petri-heil-ac38bb96';
-const ASSETS = ['./', './index.html', './manifest.webmanifest', './icon-192.png', './icon-512.png'];
+const CACHE = 'petri-heil-11b099fd';
+const ASSETS = ['./', './index.html', './datenschutz.html', './manifest.webmanifest', './icon-192.png', './icon-512.png'];
 
 self.addEventListener('install', e => {
   e.waitUntil(caches.open(CACHE).then(c => c.addAll(ASSETS)).then(() => self.skipWaiting()));
@@ -19,12 +19,14 @@ self.addEventListener('fetch', e => {
   if (req.method !== 'GET') return; // Supabase-Aufrufe laufen direkt durch
 
   // Die Seite selbst: online immer frisch holen, offline aus dem Speicher
+  // Die Datenschutzseite hat ihren eigenen Platz, sonst läge sie offline anstelle des Spiels
   if (req.mode === 'navigate') {
+    const seite = /\/datenschutz(\.html)?$/.test(new URL(req.url).pathname) ? './datenschutz.html' : './index.html';
     e.respondWith(fetch(req).then(res => {
       const copy = res.clone();
-      caches.open(CACHE).then(c => c.put('./index.html', copy)).catch(() => {});
+      caches.open(CACHE).then(c => c.put(seite, copy)).catch(() => {});
       return res;
-    }).catch(() => caches.match('./index.html')));
+    }).catch(() => caches.match(seite)));
     return;
   }
 

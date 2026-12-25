@@ -1,0 +1,203 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Datenschutz – Petri Heil</title>
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#121a2b">
+<link rel="icon" href="favicon.ico" sizes="any">
+<style>
+/* Farben wie im Spiel. Bewusst ohne Schriften von Google: Diese Seite lädt nichts von fremden Servern. */
+:root{
+  --ink:#121a2b; --ink-2:#18223a; --panel:#1f2b45; --line:#3a4b6e;
+  --cream:#f3e9d2; --muted:#a3b1c7; --gold:#f2c14e; --bob:#e4573d; --shadow:#080c16;
+  --f-disp:"Courier New",ui-monospace,monospace;
+  color-scheme:dark;
+}
+*{box-sizing:border-box}
+[hidden]{display:none!important}
+body{margin:0;background:var(--ink);color:var(--cream);font:17px/1.55 system-ui,"Segoe UI",sans-serif;
+  padding:max(14px,env(safe-area-inset-top,0px)) 14px max(28px,env(safe-area-inset-bottom,0px));
+  background-image:radial-gradient(var(--ink-2) 1px,transparent 1px);background-size:6px 6px}
+main{max-width:760px;margin:0 auto;padding:20px 22px 26px;background:var(--panel);border:3px solid var(--cream);box-shadow:6px 6px 0 var(--shadow);overflow-wrap:break-word}
+.top{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:12px}
+.lang{display:flex;gap:6px}
+.lang button{font:700 15px var(--f-disp);min-height:40px;padding:6px 12px;background:var(--ink-2);color:var(--cream);border:2px solid var(--line);cursor:pointer}
+.lang button:hover{border-color:var(--cream)}
+.lang button[aria-pressed="true"]{background:var(--gold);border-color:var(--gold);color:var(--ink)}
+h1{margin:22px 0 4px;font:700 clamp(18px,6.4vw,34px)/1.1 var(--f-disp);text-shadow:2px 2px 0 var(--bob);overflow-wrap:anywhere}
+h2{margin:30px 0 6px;font:700 20px/1.25 var(--f-disp);color:var(--gold)}
+p{margin:0 0 12px}
+ul{margin:0 0 12px;padding-left:22px}
+li{margin-bottom:5px}
+a{color:var(--gold)}
+.stand{color:var(--muted)}
+.kurz{padding:12px 16px;background:var(--ink-2);border:2px solid var(--line)}
+.kurz ul{margin:0}
+:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+@media (max-width:520px){main{padding:16px 14px 20px;box-shadow:3px 3px 0 var(--shadow)}}
+</style>
+</head>
+<body>
+<main>
+  <div class="top">
+    <a href="./" id="zurueck">← Zurück zum Spiel</a>
+    <div class="lang"><button type="button" data-l="de">Deutsch</button><button type="button" data-l="en">English</button></div>
+  </div>
+
+  <section id="text-de" lang="de">
+    <h1>Datenschutzerklärung</h1>
+    <p class="stand">Petri Heil (petri.fmcode.de) · Stand: 25. Dezember 2026</p>
+
+    <h2>1. Wer ist verantwortlich?</h2>
+    <p>Finn Marinov<br>E-Mail: <a href="mailto:kontakt@fmcode.de">kontakt@fmcode.de</a></p>
+    <p>Petri Heil ist ein privates, kostenloses Hobbyprojekt ohne Werbung.</p>
+
+    <h2>2. Kurz gesagt</h2>
+    <div class="kurz"><ul>
+      <li>Du spielst ohne Anmeldung und ohne Cookies. Eine E-Mail-Adresse oder ein Passwort wird nicht abgefragt.</li>
+      <li>Dein Spielstand liegt in deinem Browser und wird automatisch auch online gespeichert, unter einem zufälligen Spielercode.</li>
+      <li>In der Rangliste stehen dein Ergebnis und der Name, den du selbst einträgst. Beides kann jeder sehen.</li>
+      <li>Es gibt keine Werbung, kein Tracking und keine Analyse-Werkzeuge. Gezählt werden nur Seitenaufrufe, ohne IP-Adresse.</li>
+      <li>Die Schriften des Spiels kommen von Google. Dabei erfährt Google deine IP-Adresse.</li>
+    </ul></div>
+
+    <h2>3. Aufruf der Seite</h2>
+    <p>Die Seite liegt bei GitHub Pages (GitHub Inc., 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, USA). Beim Aufruf speichert GitHub deine IP-Adresse aus Sicherheitsgründen in Protokollen. Rechtsgrundlage ist das berechtigte Interesse an einem sicheren Betrieb der Seite (Art. 6 Abs. 1 lit. f DSGVO). GitHub ist nach dem EU-US Data Privacy Framework zertifiziert. Mehr dazu in der <a href="https://docs.github.com/de/site-policy/privacy-policies/github-general-privacy-statement">Datenschutzerklärung von GitHub</a>.</p>
+
+    <h2>4. Schriften von Google</h2>
+    <p>Das Spiel lädt seine zwei Pixel-Schriften (Silkscreen und VT323) von Google Fonts, also von den Servern fonts.googleapis.com und fonts.gstatic.com. Anbieter ist Google Ireland Limited (Gordon House, Barrow Street, Dublin 4, Irland). Dabei bekommt Google deine IP-Adresse, die abgerufene Adresse der Schrift, Angaben zu deinem Browser und Betriebssystem und die Seite, von der die Anfrage kommt. Das kann auch auf Servern in den USA geschehen. Google LLC ist nach dem EU-US Data Privacy Framework zertifiziert.</p>
+    <p>Nach Angaben von Google werden dabei keine Cookies gesetzt und keine Profile für Werbung gebildet. Rechtsgrundlage ist das berechtigte Interesse an einer einheitlichen Darstellung des Spiels (Art. 6 Abs. 1 lit. f DSGVO). Mehr dazu in den <a href="https://fonts.google.com/faq#privacy">Hinweisen zu Google Fonts</a> und in der <a href="https://policies.google.com/privacy?hl=de">Datenschutzerklärung von Google</a>. Die Seite, die du gerade liest, lädt keine Schriften von Google.</p>
+
+    <h2>5. Speicher im Browser (keine Cookies)</h2>
+    <p>Das Spiel legt im lokalen Speicher deines Browsers ab:</p>
+    <ul>
+      <li>deinen Spielstand: Münzen, Ruten, Köder und Ausrüstung, Fangbuch, Rekord, Tagesrunden, Pokale, Glücksrad, deine letzte Auswahl in der Angeltasche und, falls eingetragen, deinen Namen für die Rangliste</li>
+      <li>deinen Spielercode</li>
+      <li>die gewählte Sprache und ob der Ton an ist</li>
+    </ul>
+    <p>Außerdem merkt sich der Browser die Dateien des Spiels, damit es auch ohne Internet läuft. Das alles ist für die Funktionen nötig, die du nutzt (§ 25 Abs. 2 Nr. 2 TDDDG). Löschen kannst du es in den Einstellungen deines Browsers (Websitedaten löschen). Schreib dir vorher deinen Spielercode auf, sonst kommst du an den online gespeicherten Spielstand nicht mehr heran.</p>
+
+    <h2>6. Spielstand online und Spielercode</h2>
+    <p>Beim ersten Start erzeugt das Spiel einen zufälligen Spielercode (zum Beispiel PETRI-A1B2-C3D4). Unter diesem Code wird dein Spielstand automatisch in einer Datenbank bei Supabase (siehe Abschnitt 9) gespeichert, beim ersten Start und danach nach jeder Änderung. So kannst du ihn auf ein anderes Gerät holen. Gespeichert werden:</p>
+    <ul>
+      <li>der Spielercode und der Spielstand aus Abschnitt 5</li>
+      <li>dein Name für die Rangliste, falls du einen einträgst</li>
+      <li>dein Rekord und deine letzte Tagesrunde, jeweils mit Punkten, Zahl der Fische und bestem Fang</li>
+      <li>deine Siege und Podestplätze und bis zu welchem Tag du die Belohnung bekommen hast</li>
+      <li>der Zeitpunkt der letzten Speicherung</li>
+    </ul>
+    <p>Der Spielercode funktioniert wie ein Schlüssel: Wer ihn kennt, kann deinen Spielstand laden und auch überschreiben. Gib ihn deshalb nur weiter, wenn du das willst. Bei „Link teilen“ steht der Code in der Adresse des Links und wird beim Öffnen auch an GitHub übertragen.</p>
+    <p>Rechtsgrundlage ist Art. 6 Abs. 1 lit. b DSGVO, weil der Spielstand zum Spiel gehört, das du nutzen willst. Die Daten bleiben gespeichert, bis du sie löschen lässt. Eine automatische Löschung gibt es nicht. Schreib mir dafür eine E-Mail mit deinem Spielercode, denn ohne den Code kann ich deinen Spielstand nicht sicher zuordnen.</p>
+
+    <h2>7. Rangliste</h2>
+    <p>Die Rangliste zeigt die besten 25 Ergebnisse, einmal für den heutigen Tag und einmal für alle Zeiten. Jeder, der das Spiel öffnet, kann sie sehen: Name, Punkte, Zahl der Fische und bester Fang. Bei der Liste für alle Zeiten wird auch der Zeitpunkt der letzten Speicherung mitgeschickt, das Spiel zeigt ihn aber nicht an. Der Spielercode steht nie in der Rangliste.</p>
+    <p>Einen Namen einzutragen ist freiwillig. Ohne Namen erscheint dein Ergebnis als „Namenlos“. Nimm am besten einen Spitznamen, nicht deinen vollen Namen. Ändern kannst du ihn jederzeit in der Rangliste. Soll er ganz weg, schreib mir (Kontakt in Abschnitt 1).</p>
+    <p>Rechtsgrundlage ist Art. 6 Abs. 1 lit. b DSGVO, weil die gemeinsame Rangliste Teil des Spiels ist. Für den Namen ist es Art. 6 Abs. 1 lit. a DSGVO (deine Einwilligung durch das Eintragen). Du kannst sie jederzeit für die Zukunft widerrufen.</p>
+
+    <h2>8. Besucherzähler und Spieler online</h2>
+    <p><b>Besucherzähler:</b> Bei jedem Aufruf zählt das Spiel einen Seitenaufruf in der Datenbank bei Supabase. Gespeichert werden nur das Datum, der Name des Spiels und die Seite, von der du kommst (nur der Domainname, z. B. „google.com“). Keine IP-Adresse, kein Cookie, kein Spielercode, nichts, womit man dich wiedererkennen könnte.</p>
+    <p><b>Spieler online:</b> Solange das Spiel offen ist, meldet es sich über Supabase Realtime in einem Kanal an, damit man sehen kann, wie viele gerade spielen. Mitgeschickt werden nur eine zufällige Kennung, die bei jedem Laden der Seite neu entsteht, der Name des Spiels und ob du im Menü bist oder angelst. Dein Name und dein Spielercode sind nicht dabei. Das wird nicht gespeichert und verschwindet, sobald du den Tab schließt oder er eine Minute im Hintergrund liegt.</p>
+    <p>Rechtsgrundlage ist das berechtigte Interesse zu wissen, wie oft das Spiel aufgerufen wird und wie viele gerade spielen (Art. 6 Abs. 1 lit. f DSGVO).</p>
+
+    <h2>9. Supabase</h2>
+    <p>Anbieter der Datenbank ist Supabase (Supabase Pte. Ltd., 65 Chulia Street #38-02/03, OCBC Centre, Singapur 049513). Supabase verarbeitet die Daten in meinem Auftrag auf Servern seiner Dienstleister. Dabei kann auch eine Verarbeitung außerhalb der EU stattfinden. Dafür gelten die Standardvertragsklauseln der EU-Kommission aus dem Vertrag zur Auftragsverarbeitung von Supabase. Wie jeder Server verarbeitet Supabase bei jeder Anfrage deine IP-Adresse. Mehr in der <a href="https://supabase.com/privacy">Datenschutzerklärung von Supabase</a>.</p>
+
+    <h2>10. Deine Rechte</h2>
+    <p>Du hast das Recht auf Auskunft, Berichtigung, Löschung, Einschränkung der Verarbeitung, Datenübertragbarkeit und Widerspruch (Art. 15 bis 21 DSGVO). Schreib dafür einfach an die E-Mail oben und gib deinen Spielercode an, wenn es um deinen Spielstand geht. Außerdem kannst du dich bei einer Datenschutz-Aufsichtsbehörde beschweren, zum Beispiel bei der deines Bundeslands.</p>
+
+    <h2>11. Kinder und Jugendliche</h2>
+    <p>Wenn du unter 16 bist, frag bitte deine Eltern, bevor du einen Namen in die Rangliste einträgst.</p>
+  </section>
+
+  <section id="text-en" lang="en" hidden>
+    <h1>Privacy policy</h1>
+    <p class="stand">Petri Heil (petri.fmcode.de) · Last updated: 25 December 2026</p>
+
+    <h2>1. Who is responsible?</h2>
+    <p>Finn Marinov<br>E-mail: <a href="mailto:kontakt@fmcode.de">kontakt@fmcode.de</a></p>
+    <p>Petri Heil is a private, free hobby project without ads.</p>
+
+    <h2>2. In short</h2>
+    <div class="kurz"><ul>
+      <li>You play without signing in and without cookies. You are never asked for an e-mail address or a password.</li>
+      <li>Your save is kept in your browser and is also stored online automatically, under a random player code.</li>
+      <li>The leaderboard shows your result and the name you enter yourself. Everyone can see both.</li>
+      <li>There are no ads, no tracking and no analytics tools. Only page views are counted, without IP addresses.</li>
+      <li>The game’s fonts come from Google. Google learns your IP address in the process.</li>
+    </ul></div>
+
+    <h2>3. Visiting the site</h2>
+    <p>The site is hosted on GitHub Pages (GitHub Inc., 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, USA). When you visit, GitHub stores your IP address in logs for security reasons. The legal basis is the legitimate interest in operating the site securely (Art. 6(1)(f) GDPR). GitHub is certified under the EU-U.S. Data Privacy Framework. See the <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub privacy statement</a>.</p>
+
+    <h2>4. Fonts from Google</h2>
+    <p>The game loads its two pixel fonts (Silkscreen and VT323) from Google Fonts, that is, from the servers fonts.googleapis.com and fonts.gstatic.com. The provider is Google Ireland Limited (Gordon House, Barrow Street, Dublin 4, Ireland). Google receives your IP address, the address of the requested font, details of your browser and operating system, and the site the request comes from. This may also take place on servers in the USA. Google LLC is certified under the EU-U.S. Data Privacy Framework.</p>
+    <p>According to Google, no cookies are set and no advertising profiles are created. The legal basis is the legitimate interest in a consistent look of the game (Art. 6(1)(f) GDPR). See the <a href="https://fonts.google.com/faq#privacy">Google Fonts notes</a> and the <a href="https://policies.google.com/privacy?hl=en">Google privacy policy</a>. The page you are reading now does not load any fonts from Google.</p>
+
+    <h2>5. Browser storage (no cookies)</h2>
+    <p>The game stores in your browser’s local storage:</p>
+    <ul>
+      <li>your save: coins, rods, bait and equipment, catch log, best score, daily rounds, trophies, wheel of fortune, your last choices in the tackle bag and, if you entered one, your name for the leaderboard</li>
+      <li>your player code</li>
+      <li>the chosen language and whether the sound is on</li>
+    </ul>
+    <p>The browser also keeps the game’s files so that it works without an internet connection. All of this is required for the features you use (Section 25(2) No. 2 TDDDG). You can delete it in your browser settings (clear site data). Write down your player code first, otherwise you can no longer reach the save stored online.</p>
+
+    <h2>6. Online save and player code</h2>
+    <p>On the first start the game creates a random player code (for example PETRI-A1B2-C3D4). Under this code your save is automatically stored in a database at Supabase (see section 9), on the first start and then after every change. This lets you move it to another device. The following is stored:</p>
+    <ul>
+      <li>the player code and the save described in section 5</li>
+      <li>your name for the leaderboard, if you enter one</li>
+      <li>your best round and your latest daily round, each with points, number of fish and best catch</li>
+      <li>your wins and podium places, and up to which day you have received the reward</li>
+      <li>the time of the last save</li>
+    </ul>
+    <p>The player code works like a key: anyone who knows it can load your save and also overwrite it. So only pass it on if you want to. With “Share link” the code is part of the link’s address and is also sent to GitHub when the link is opened.</p>
+    <p>The legal basis is Art. 6(1)(b) GDPR because the save is part of the game you want to use. The data is kept until you have it deleted. There is no automatic deletion. To have it deleted, send me an e-mail with your player code, because without the code I cannot reliably tell which save is yours.</p>
+
+    <h2>7. Leaderboard</h2>
+    <p>The leaderboard shows the best 25 results, once for today and once for all time. Everyone who opens the game can see it: name, points, number of fish and best catch. For the all-time list the time of the last save is sent as well, but the game does not display it. The player code never appears on the leaderboard.</p>
+    <p>Entering a name is optional. Without a name your result appears as “Namenlos” (German for “nameless”). Best use a nickname, not your full name. You can change it at any time on the leaderboard. If you want it removed completely, write to me (contact in section 1).</p>
+    <p>The legal basis is Art. 6(1)(b) GDPR because the shared leaderboard is part of the game. For the name it is Art. 6(1)(a) GDPR (your consent by entering it). You can withdraw it at any time for the future.</p>
+
+    <h2>8. Visitor counter and players online</h2>
+    <p><b>Visitor counter:</b> On every visit the game counts a page view in the database at Supabase. Only the date, the name of the game and the site you came from (only the domain name, e.g. “google.com”) are stored. No IP address, no cookie, no player code, nothing that could identify you.</p>
+    <p><b>Players online:</b> While the game is open, it joins a channel through Supabase Realtime so that the number of current players can be shown. Only a random ID that is created anew each time the page loads, the name of the game and whether you are in the menu or fishing are sent. Your name and your player code are not included. Nothing of this is stored, and it disappears as soon as you close the tab or it has been in the background for a minute.</p>
+    <p>The legal basis is the legitimate interest in knowing how often the game is opened and how many people are playing (Art. 6(1)(f) GDPR).</p>
+
+    <h2>9. Supabase</h2>
+    <p>The database is provided by Supabase (Supabase Pte. Ltd., 65 Chulia Street #38-02/03, OCBC Centre, Singapore 049513). Supabase processes the data on my behalf on servers of its service providers, which may include processing outside the EU. The EU Standard Contractual Clauses in Supabase’s data processing agreement apply to this. Like any server, Supabase processes your IP address with every request. See the <a href="https://supabase.com/privacy">Supabase privacy policy</a>.</p>
+
+    <h2>10. Your rights</h2>
+    <p>You have the right of access, rectification, erasure, restriction of processing, data portability and objection (Art. 15 to 21 GDPR). Just write to the e-mail address above and include your player code if it is about your save. You can also lodge a complaint with a data protection supervisory authority, for example the one in your country or state.</p>
+
+    <h2>11. Children and teenagers</h2>
+    <p>If you are under 16, please ask your parents before entering a name on the leaderboard.</p>
+
+    <p class="stand">The German version is authoritative.</p>
+  </section>
+</main>
+<script>
+// Gleiche Sprache wie im Spiel: eigene Wahl (petriheil.sprache), sonst Englisch. #de/#en in der Adresse geht vor.
+(function () {
+  var wahl = location.hash === '#de' ? 'de' : location.hash === '#en' ? 'en' : null;
+  if (!wahl) { try { wahl = localStorage.getItem('petriheil.sprache'); } catch (e) {} }
+  if (wahl !== 'de' && wahl !== 'en') wahl = 'en';
+  var knoepfe = document.querySelectorAll('.lang button');
+  function zeige(code) {
+    document.getElementById('text-de').hidden = code !== 'de';
+    document.getElementById('text-en').hidden = code !== 'en';
+    document.documentElement.lang = code;
+    document.title = code === 'de' ? 'Datenschutz – Petri Heil' : 'Privacy – Petri Heil';
+    document.getElementById('zurueck').textContent = code === 'de' ? '← Zurück zum Spiel' : '← Back to the game';
+    for (var i = 0; i < knoepfe.length; i++) knoepfe[i].setAttribute('aria-pressed', String(knoepfe[i].getAttribute('data-l') === code));
+  }
+  for (var i = 0; i < knoepfe.length; i++) {
+    knoepfe[i].addEventListener('click', function () { zeige(this.getAttribute('data-l')); });
+  }
+  zeige(wahl);
+})();
+</script>
+</body>
+</html>
